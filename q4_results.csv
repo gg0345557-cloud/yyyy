@@ -1,0 +1,3 @@
+pdc_id,station_id,operator_key,matched_connectors,power_raw,power_status,reason
+FRS35E352220012,FRS35P35222001,bouygues energies services,TYPE_2,22.08,conflicting,duplicate source rows disagree on power
+FRS69EMAT0250081,FRS69SYD6900142,qovoltis,TYPE_2,22,conflicting,duplicate source rows disagree on power

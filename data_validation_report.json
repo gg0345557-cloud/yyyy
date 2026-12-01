@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "row_count_matches_raw",
+      "passed": true,
+      "detail": "raw=200"
+    },
+    {
+      "check": "blank_rows_recomputed",
+      "passed": true,
+      "detail": "recomputed=0, rejected=0"
+    },
+    {
+      "check": "rows_all_equals_raw_minus_rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_data_loss_accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "point_ids_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_empty_point_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_empty_station_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_rows_unique_in_rows_all",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every_row_maps_to_a_point",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "n_source_rows_sums_to_rows_all",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "valid_power_is_positive",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "invalid_power_not_filled",
+      "passed": true,
+      "detail": "power_kw must be NaN unless status=valid"
+    },
+    {
+      "check": "conflicting_dups_flagged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "missing_ids_use_explicit_unknown",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

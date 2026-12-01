@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "all_nodes_have_known_type",
+      "passed": true,
+      "detail": "{'ConnectorType': 5, 'SourceDocument': 2, 'EVModel': 1, 'Operator': 35, 'ChargingStation': 70, 'ConnectorInstance': 190, 'SourceRecord': 200}"
+    },
+    {
+      "check": "connector_instances_match_unique_points",
+      "passed": true,
+      "detail": "graph=190, points=190"
+    },
+    {
+      "check": "stations_match_unique_station_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_duplicate_entities_by_natural_key",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no_empty_node_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_edges_match_schema_signatures",
+      "passed": true,
+      "detail": "{}"
+    },
+    {
+      "check": "referential_integrity_points_have_exactly_one_station",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no_isolated_nodes_except_unused_connector_types",
+      "passed": true,
+      "detail": "isolated=1; unexpected=[]"
+    },
+    {
+      "check": "provenance_full_coverage_describes",
+      "passed": true,
+      "detail": "{'ChargingStation': (70, 70), 'ConnectorInstance': (190, 190), 'Operator': (35, 35)}"
+    },
+    {
+      "check": "every_source_record_derived_from_document",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q1_graph_equals_tabular_pdc_set",
+      "passed": true,
+      "detail": "graph=186, tabular=186"
+    },
+    {
+      "check": "q1_matched_connectors_operator_station_agree",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q2_graph_equals_tabular",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_station_set_and_counts_agree",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q3_power_stats_agree",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q4_graph_equals_tabular",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "q4_never_contains_valid_power",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "missing_power_not_treated_as_zero_or_incompatible",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "node_type_distribution": {
+    "ConnectorType": 5,
+    "SourceDocument": 2,
+    "EVModel": 1,
+    "Operator": 35,
+    "ChargingStation": 70,
+    "ConnectorInstance": 190,
+    "SourceRecord": 200
+  },
+  "edge_type_distribution": {
+    "DERIVED_FROM": 201,
+    "SUPPORTS": 2,
+    "HAS_CONNECTOR": 190,
+    "OPERATED_BY": 70,
+    "HAS_TYPE": 257,
+    "DESCRIBES": 590
+  },
+  "isolated_nodes": 1,
+  "unknown_pdc_id_nodes": 2,
+  "unknown_station_nodes": 5,
+  "provenance_coverage": {
+    "source_record_nodes": 200,
+    "ChargingStation": {
+      "total": 70,
+      "with_describes": 70,
+      "coverage": 1.0,
+      "uncovered_examples": []
+    },
+    "ConnectorInstance": {
+      "total": 190,
+      "with_describes": 190,
+      "coverage": 1.0,
+      "uncovered_examples": []
+    },
+    "Operator": {
+      "total": 35,
+      "with_describes": 35,
+      "coverage": 1.0,
+      "uncovered_examples": []
+    }
+  },
+  "query_sizes": {
+    "q1": 186,
+    "q2_operators": 35,
+    "q3_stations": 43,
+    "q4": 2
+  },
+  "build_stats": {
+    "points": 190,
+    "source_records": 200,
+    "describes_skipped_missing_target": 10,
+    "nodes": 503,
+    "edges": 1310
+  }
+}

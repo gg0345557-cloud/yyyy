@@ -1,0 +1,18 @@
+{
+  "vehicle": {
+    "id": "EV::DEMO::generic_type2_ccs",
+    "label": "DEMO vehicle (generic; NOT a real model)",
+    "supported_connectors": [
+      "TYPE_2",
+      "COMBO_CCS"
+    ],
+    "verification_status": "DEMO_ASSUMPTION_UNVERIFIED"
+  },
+  "note": "DEMO assumption: connector match only, not verified charging compatibility",
+  "sizes": {
+    "q1": 186,
+    "q2": 35,
+    "q3": 43,
+    "q4": 2
+  }
+}

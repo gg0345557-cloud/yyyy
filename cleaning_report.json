@@ -1,0 +1,208 @@
+{
+  "dataset": {
+    "dataset_slug": "fichier-consolide-des-bornes-de-recharge-pour-vehicules-electriques",
+    "api_base": "https://www.data.gouv.fr/api/1",
+    "resource_id": "eb76d20a-8501-400e-b336-d85724de5435",
+    "resource_title": "Consolidation de la dernière version à date du schéma (v2.3.1) - 20261130",
+    "resource_last_modified": "2026-11-30T04:54:17.719000+00:00",
+    "publisher_checksum": {
+      "type": "sha1",
+      "value": "486bc24dc2aa57ca591395f6e3972e8fea71392c"
+    },
+    "source_url": "https://static.data.gouv.fr/resources/base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques/20261130-045356/consolidation-etalab-schema-irve-statique-v-2.3.1-20261130.csv",
+    "download_utc": "2026-12-01T03:56:27.107031+00:00",
+    "filename": "irve_20261201.csv",
+    "sha256": "42bca2d663092cf7f83f791dc951ca706c38617cac59dc311e12172331d1251f",
+    "size_bytes": 107467300,
+    "row_count": 154725,
+    "column_count": 52,
+    "encoding": "utf-8-sig",
+    "debug_sample": true,
+    "sample": {
+      "requested": 200,
+      "returned": 200,
+      "seed": 42,
+      "duplicate_groups_included": 8,
+      "full_file_rows": 154725,
+      "note": "DEBUG SAMPLE - do not report as dataset statistics"
+    }
+  },
+  "input": {
+    "rows": 200,
+    "columns": 52,
+    "original_columns": [
+      "nom_amenageur",
+      "siren_amenageur",
+      "contact_amenageur",
+      "nom_operateur",
+      "contact_operateur",
+      "telephone_operateur",
+      "nom_enseigne",
+      "id_station_itinerance",
+      "id_station_local",
+      "nom_station",
+      "implantation_station",
+      "adresse_station",
+      "code_insee_commune",
+      "coordonneesXY",
+      "nbre_pdc",
+      "id_pdc_itinerance",
+      "id_pdc_local",
+      "puissance_nominale",
+      "prise_type_ef",
+      "prise_type_2",
+      "prise_type_combo_ccs",
+      "prise_type_chademo",
+      "prise_type_autre",
+      "gratuit",
+      "paiement_acte",
+      "paiement_cb",
+      "paiement_autre",
+      "tarification",
+      "condition_acces",
+      "reservation",
+      "horaires",
+      "accessibilite_pmr",
+      "restriction_gabarit",
+      "station_deux_roues",
+      "raccordement",
+      "num_pdl",
+      "date_mise_en_service",
+      "observations",
+      "date_maj",
+      "cable_t2_attache",
+      "last_modified",
+      "datagouv_dataset_id",
+      "datagouv_resource_id",
+      "datagouv_organization_or_owner",
+      "created_at",
+      "consolidated_longitude",
+      "consolidated_latitude",
+      "consolidated_code_postal",
+      "consolidated_commune",
+      "consolidated_is_lon_lat_correct",
+      "consolidated_is_code_insee_verified",
+      "consolidated_is_code_insee_modified"
+    ],
+    "normalised_columns": [
+      "nom_amenageur",
+      "siren_amenageur",
+      "contact_amenageur",
+      "nom_operateur",
+      "contact_operateur",
+      "telephone_operateur",
+      "nom_enseigne",
+      "id_station_itinerance",
+      "id_station_local",
+      "nom_station",
+      "implantation_station",
+      "adresse_station",
+      "code_insee_commune",
+      "coordonneesxy",
+      "nbre_pdc",
+      "id_pdc_itinerance",
+      "id_pdc_local",
+      "puissance_nominale",
+      "prise_type_ef",
+      "prise_type_2",
+      "prise_type_combo_ccs",
+      "prise_type_chademo",
+      "prise_type_autre",
+      "gratuit",
+      "paiement_acte",
+      "paiement_cb",
+      "paiement_autre",
+      "tarification",
+      "condition_acces",
+      "reservation",
+      "horaires",
+      "accessibilite_pmr",
+      "restriction_gabarit",
+      "station_deux_roues",
+      "raccordement",
+      "num_pdl",
+      "date_mise_en_service",
+      "observations",
+      "date_maj",
+      "cable_t2_attache",
+      "last_modified",
+      "datagouv_dataset_id",
+      "datagouv_resource_id",
+      "datagouv_organization_or_owner",
+      "created_at",
+      "consolidated_longitude",
+      "consolidated_latitude",
+      "consolidated_code_postal",
+      "consolidated_commune",
+      "consolidated_is_lon_lat_correct",
+      "consolidated_is_code_insee_verified",
+      "consolidated_is_code_insee_modified"
+    ]
+  },
+  "missing_optional_columns_filled_empty": [],
+  "row_accounting": {
+    "rows_in": 200,
+    "rows_rejected_blank": 0,
+    "rows_kept": 200,
+    "unique_points_out": 190,
+    "rows_merged_into_canonical": 10,
+    "identity_holds": true
+  },
+  "identifiers": {
+    "points_with_unknown_pdc_id": 2,
+    "points_with_unknown_station_id": 5,
+    "distinct_stations": 70,
+    "station_ids_only_in_noncanonical_rows": 8,
+    "operator_keys_only_in_noncanonical_rows": 2
+  },
+  "duplicates": {
+    "groups": 10,
+    "exact_groups": 0,
+    "conflicting_groups": 10,
+    "rows_in_duplicate_groups": 20,
+    "conflict_field_frequency": {
+      "station_id": 8,
+      "operator": 7,
+      "address": 7,
+      "station_name": 6,
+      "coordinates": 3,
+      "power": 2
+    },
+    "group_size_distribution": {
+      "2": 10
+    },
+    "origin_relation_counts": {
+      "different_datasets": 10
+    },
+    "origin_relation_by_classification": [
+      {
+        "classification": "conflicting",
+        "origin_relation": "different_datasets",
+        "n": 10
+      }
+    ]
+  },
+  "connector_status_counts": {
+    "declared": 190
+  },
+  "connector_type_counts_points": {
+    "TYPE_EF": 66,
+    "TYPE_2": 153,
+    "COMBO_CCS": 35,
+    "CHADEMO": 3,
+    "OTHER": 0
+  },
+  "power_status_counts": {
+    "valid": 188,
+    "conflicting": 2
+  },
+  "operators": {
+    "distinct_original_names": 38,
+    "distinct_normalised_keys": 35,
+    "points_with_unknown_operator": 1
+  },
+  "coordinates": {
+    "points_with_valid_coordinates": 190
+  },
+  "rejection_reasons": {}
+}
